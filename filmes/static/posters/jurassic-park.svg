@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="450" viewBox="0 0 300 450">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#134e5e"/><stop offset="1" stop-color="#71b280"/></linearGradient></defs>
+<rect width="300" height="450" fill="url(#g)"/>
+<circle cx="230" cy="110" r="70" fill="#fffbea" opacity="0.12"/>
+<circle cx="60" cy="380" r="110" fill="#fffbea" opacity="0.07"/>
+<text x="150" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="6" fill="#fffbea" opacity="0.8">MANGEFLIX</text>
+<text x="150" y="274" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="40" font-weight="900" fill="#fffbea">JURASSIC</text><text x="150" y="326" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="40" font-weight="900" fill="#fffbea">PARK</text>
+<line x1="110" y1="358" x2="190" y2="358" stroke="#fffbea" stroke-width="2" opacity="0.6"/>
+<text x="150" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#fffbea" opacity="0.9">Aventura · 1993</text>
+</svg>
